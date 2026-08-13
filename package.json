@@ -1,0 +1,12 @@
+{
+  "name": "copilot-model-mixer",
+  "version": "1.0.0",
+  "description": "CLI to define and benchmark model-switching strategies across Copilot and Anthropic providers in VS Code 1.133 AHP sessions",
+  "main": "src/index.js",
+  "bin": {
+    "model-mixer": "src/index.js"
+  },
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["copilot", "anthropic", "claude", "ahp", "model-switching", "vscode"]
+}
